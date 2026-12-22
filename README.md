@@ -57,5 +57,3 @@ The project uses Logistic Regression to predict student performance based on aca
 
 The current dataset contains 200 synthetic student records. The reported accuracy is from testing on this synthetic dataset and does not represent validated real-world performance.
 
-## Note
-This is an academic internship project developed for learning and demonstration purposes.
